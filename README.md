@@ -8,14 +8,17 @@ I'm a frontend developer based in Goslar, Germany. For over five years I built e
 
 **[The Coop Ledger](https://github.com/19101990/the-coop-ledger)** · [Live demo](https://the-coop-ledger.vercel.app/)
 A farm management app in daily use on the family farm: livestock history, daily production logs, sales, and inventory. Installable and offline-ready, with a demo mode so you can try it without touching real data.
+
 <sub>React · TypeScript · Vite · Tailwind CSS · Supabase</sub>
 
 **[Behörden Buddy](https://github.com/19101990/behoerden-buddy)** *(in progress)*
 An AI assistant I'm building for German official letters. You upload a PDF or an image of a letter, and it pulls out the sender, reference number, and deadlines, explains the letter in plain language, drafts a reply, and offers to add deadlines to your calendar. Nothing happens without the user's approval.
+
 <sub>Python · FastAPI · Pydantic · React · TypeScript · LLM APIs</sub>
 
 **[Board Game Library](https://github.com/19101990/boardgames-library)** · [Live demo](https://boardgames-library-ten.vercel.app/)
 A tracker for my board game collection and game nights, with AI suggestions for what to play next. The code checks every AI suggestion against BoardGameGeek data before showing it, and user input is limited, cleaned, and guarded against prompt injection.
+
 <sub>Next.js · TypeScript · Supabase · Cloudflare Workers AI</sub>
 
 ### How I work
