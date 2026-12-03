@@ -1,27 +1,41 @@
-### Hi there!
+### Hi, I'm Ewa
 
-I'm a Frontend Web Developer based in Goslar, Germany. 
+I'm a frontend developer based in Goslar, Germany. For over five years I built e-commerce storefronts and corporate websites at a SaaS company, most recently with **React, Next.js, and TypeScript**. That work lives in private company repositories, so the projects below are my own: apps I build for real use at home and to learn new things.
 
-For the past five years, I've been working at a SaaS company building e-commerce platforms and corporate web applications. Because all of that work lives in private corporate repositories, this GitHub is a bit of a time capsule—mostly older coursework and quick side projects. 
+**Available from January 2027** for remote frontend roles in Germany, or hybrid in the Goslar / Braunschweig area.
 
-Currently, I am looking for a remote frontend role. I value sustainable work-life balance, clear communication, and getting things done reliably. 
+### Featured projects
 
-### What I'm working with (and on)
-My daily stack revolves around **React, Next.js, and TypeScript**. 
+**[The Coop Ledger](https://github.com/19101990/the-coop-ledger)** · [Live demo](https://the-coop-ledger.vercel.app/)
+A farm management app in daily use on the family farm: livestock history, daily production logs, sales, and inventory. Installable and offline-ready, with a demo mode so you can try it without touching real data.
+<sub>React · TypeScript · Vite · Tailwind CSS · Supabase</sub>
 
-Right now, my primary professional goal is deepening my understanding of these tools. I am focusing on intentional, architectural coding—moving away from just "getting it to work" and diving deeper into the actual mechanics of React and TS to write cleaner, more maintainable code. Ultimately, I'd love to transition into a full-stack role, but for now, I'm fully dedicated to mastering the modern frontend.
+**[Behörden Buddy](https://github.com/19101990/behoerden-buddy)** *(in progress)*
+An AI assistant I'm building for German official letters. You upload a PDF or an image of a letter, and it pulls out the sender, reference number, and deadlines, explains the letter in plain language, drafts a reply, and offers to add deadlines to your calendar. Nothing happens without the user's approval.
+<sub>Python · FastAPI · Pydantic · React · TypeScript · LLM APIs</sub>
 
-**My toolkit:**
-* JavaScript (ES6+) & TypeScript
-* React & Next.js
-* Headless CMS (DatoCMS, GraphQL)
-* QA & Testing (Playwright)
+**[Board Game Library](https://github.com/19101990/boardgames-library)** · [Live demo](https://boardgames-library-ten.vercel.app/)
+A tracker for my board game collection and game nights, with AI suggestions for what to play next. The code checks every AI suggestion against BoardGameGeek data before showing it, and user input is limited, cleaned, and guarded against prompt injection.
+<sub>Next.js · TypeScript · Supabase · Cloudflare Workers AI</sub>
 
-### Offline
-I work to live, and I value my time away from the screen. I live on a farm, which provides the perfect balance to web development. 
+### How I work
 
-I'm a naturally curious person, which means when I find a new hobby, I tend to dive in deep. Currently, that includes woodworking, taking care of the farm, and casually playing board and card games. 
+I build AI-first with Claude. It makes me faster at implementation and debugging, while I set the requirements, review the code, and test what ships. I care about clear communication and getting things done reliably.
 
-### Let's connect!
-* **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/19101990/)
+I'm also moving into the backend side of AI products: my current project runs on Python and FastAPI, and I'm working out how to build and evaluate LLM features properly.
 
+### Toolkit
+
+- **Daily:** TypeScript, JavaScript, React, Next.js, HTML/CSS, responsive and accessible (WCAG) UI
+- **Also used:** Tailwind CSS, Chakra UI, Storybook, Vite, Supabase (Postgres, Auth, row-level security), PWAs, DatoCMS + GraphQL, Playwright, Turborepo
+- **Getting familiar with:** Python, FastAPI, Pydantic, LLM APIs, evals
+
+### Outside of work
+
+Farm life is my balance to the time I spend in front of a screen. It also shapes how I work: I like building things that are actually used and make life easier — some of my projects started as solutions to our own everyday problems. My interests are wide, and when something new catches my attention, I tend to dive in deep.
+
+Languages: Polish (native), English (fluent), German (B1).
+
+### Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/19101990/) · [XING](https://www.xing.com/profile/Ewa_Hostynska)
